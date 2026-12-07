@@ -45,11 +45,11 @@ hide_site_description: true
         <span class="portal-card-desc">MGRS search client, for planning with paper maps.</span>
         <span class="portal-card-path">/maps/ <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="portal-card" href="{{ '/blog/' | relative_url }}">
-        <span class="portal-card-meta">Field Notes</span>
-        <strong>Project Log</strong>
-        <span class="portal-card-desc">Manly projects and whatnot.</span>
-        <span class="portal-card-path">/blog/ <span aria-hidden="true">↗</span></span>
+      <a class="portal-card" href="https://printables.com/@JeremyReeder">
+        <span class="portal-card-meta">Engineering</span>
+        <strong>3D Models</strong>
+        <span class="portal-card-desc">My printable designs.</span>
+        <span class="portal-card-path">printables.com/@JeremyReeder <span aria-hidden="true">↗</span></span>
       </a>
       <a class="portal-card" href="https://www.youtube.com/@JeremyPicksLocks">
         <span class="portal-card-meta">Conquests</span>
@@ -57,11 +57,11 @@ hide_site_description: true
         <span class="portal-card-desc">Lockpicking demonstration videos.</span>
         <span class="portal-card-path">youtube.com/@JeremyPicksLocks <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="portal-card" href="https://printables.com/@JeremyReeder">
-        <span class="portal-card-meta">Engineering</span>
-        <strong>3D Models</strong>
-        <span class="portal-card-desc">My printable designs.</span>
-        <span class="portal-card-path">printables.com/@JeremyReeder <span aria-hidden="true">↗</span></span>
+      <a class="portal-card" href="{{ '/blog/' | relative_url }}">
+        <span class="portal-card-meta">Field Notes</span>
+        <strong>Project Log</strong>
+        <span class="portal-card-desc">Manly projects and whatnot.</span>
+        <span class="portal-card-path">/blog/ <span aria-hidden="true">↗</span></span>
       </a>
       <a class="portal-card" href="https://safehouse.gridscout.net/">
         <span class="portal-card-meta">Archive</span>
