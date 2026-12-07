@@ -36,7 +36,7 @@ hide_site_description: true
       <a class="portal-card" href="https://taskscout.gridscout.net/">
         <span class="portal-card-meta">Planning</span>
         <strong>TaskScout</strong>
-        <span class="portal-card-desc">Plan your day and tackle your to-do list with an AI assistant.</span>
+        <span class="portal-card-desc">Tackle your to-do list and plan your day with an AI assistant.</span>
         <span class="portal-card-path">taskscout.gridscout.net <span aria-hidden="true">↗</span></span>
       </a>
       <a class="portal-card" href="{{ '/maps/' | relative_url }}">
