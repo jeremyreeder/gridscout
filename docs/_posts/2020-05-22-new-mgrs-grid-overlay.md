@@ -15,4 +15,4 @@ photographs with those on our paper maps.
 
 [gis-surfer]: https://gissurfer.com
 [gmap4-rip]:  {{ '/2018/08/30/google-killed-gmap4.html' | prepend: site.url }}
-[gridscout]:  /
+[gridscout]:  https://map.gridscout.net/

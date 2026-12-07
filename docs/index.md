@@ -39,11 +39,11 @@ hide_site_description: true
         <span class="portal-card-desc">Tackle your to-do list and plan your day, with an AI assistant.</span>
         <span class="portal-card-path">taskscout.gridscout.net <span aria-hidden="true">↗</span></span>
       </a>
-      <a class="portal-card" href="{{ '/maps/' | relative_url }}">
+      <a class="portal-card" href="https://map.gridscout.net/">
         <span class="portal-card-meta">Cartography</span>
         <strong>GridScout Map</strong>
         <span class="portal-card-desc">MGRS search client, for planning with paper maps.</span>
-        <span class="portal-card-path">/maps/ <span aria-hidden="true">↗</span></span>
+        <span class="portal-card-path">map.gridscout.net <span aria-hidden="true">↗</span></span>
       </a>
       <a class="portal-card" href="https://printables.com/@JeremyReeder">
         <span class="portal-card-meta">Engineering</span>
