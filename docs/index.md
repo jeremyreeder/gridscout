@@ -39,6 +39,12 @@ hide_site_description: true
         <span class="portal-card-desc">MGRS search client, for planning with paper maps.</span>
         <span class="portal-card-path">/maps/ <span aria-hidden="true">↗</span></span>
       </a>
+      <a class="portal-card" href="https://taskscout.gridscout.net/">
+        <span class="portal-card-meta">Planning</span>
+        <strong>TaskScout</strong>
+        <span class="portal-card-desc">Manage tasks, reminders, and your daily agenda in chat.</span>
+        <span class="portal-card-path">taskscout.gridscout.net <span aria-hidden="true">↗</span></span>
+      </a>
       <a class="portal-card" href="{{ '/blog/' | relative_url }}">
         <span class="portal-card-meta">Field Notes</span>
         <strong>Project Log</strong>
